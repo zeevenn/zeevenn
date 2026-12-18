@@ -1,7 +1,6 @@
 # Hi there
 
-I'm a full-stack developer building web, mobile, and server-side products, mostly
-with TypeScript.
+I'm a full-stack developer building web, mobile, and server-side products.
 
 I enjoy working across the whole product: shaping an idea, designing the
 architecture, building the interface and backend, and polishing the details that
